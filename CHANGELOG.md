@@ -1,3 +1,21 @@
+# [5.2.0](https://github.com/contentful/ui-extensions-sdk/compare/v5.1.0...v5.2.0) (2026-11-18)
+
+### Features
+
+- **experience:** add setContextVariant for host-driven variant switching [NT-4362] ([#2692](https://github.com/contentful/ui-extensions-sdk/issues/2692)) ([5de6a57](https://github.com/contentful/ui-extensions-sdk/commit/5de6a5766a0ff042b81b983306f84a6acc1fadfe))
+
+# [5.1.0](https://github.com/contentful/ui-extensions-sdk/compare/v5.0.1...v5.1.0) (2026-11-10)
+
+### Features
+
+- expose AI Action invocation on the CMA client [AIS-1210] ([#2690](https://github.com/contentful/ui-extensions-sdk/issues/2690)) ([0783e78](https://github.com/contentful/ui-extensions-sdk/commit/0783e78d8ae715f2c9559e8e420f20fe4a123779))
+
+## [5.0.1](https://github.com/contentful/ui-extensions-sdk/compare/v5.0.0...v5.0.1) (2026-11-06)
+
+### Bug Fixes
+
+- bump bundled axios to 1.21.0 [AIS-1192] ([#2681](https://github.com/contentful/ui-extensions-sdk/issues/2681)) ([cc158c4](https://github.com/contentful/ui-extensions-sdk/commit/cc158c4728b39a044b2a1f34554116de62ba3085)), closes [#2678](https://github.com/contentful/ui-extensions-sdk/issues/2678)
+
 # [5.0.0](https://github.com/contentful/ui-extensions-sdk/compare/v4.76.0...v5.0.0) (2026-10-28)
 
 ### Features
